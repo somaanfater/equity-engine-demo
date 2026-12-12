@@ -1,0 +1,132 @@
+{
+  "last_updated": "2026-12-11",
+  "generated_at": "2026-12-12T00:36:33+00:00",
+  "tickers": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Hardware",
+      "as_of": "2026-12-11",
+      "price": 338.6499938964844
+    },
+    {
+      "symbol": "AMZN",
+      "name": "AMAZON COM INC",
+      "sector": "Broadline retail",
+      "as_of": "2026-12-11",
+      "price": 252.38999938964844
+    },
+    {
+      "symbol": "CAT",
+      "name": "CATERPILLAR INC",
+      "sector": "Machinery",
+      "as_of": "2026-12-11",
+      "price": 530.0
+    },
+    {
+      "symbol": "COST",
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "sector": "Consumer staples retail",
+      "as_of": "2026-12-11",
+      "price": 1048.8800048828125
+    },
+    {
+      "symbol": "DIS",
+      "name": "Walt Disney Co",
+      "sector": "Media",
+      "as_of": "2026-12-11",
+      "price": 131.6999969482422
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Interactive media",
+      "as_of": "2026-12-11",
+      "price": 268.8500061035156
+    },
+    {
+      "symbol": "JNJ",
+      "name": "JOHNSON & JOHNSON",
+      "sector": "Pharmaceuticals",
+      "as_of": "2026-12-11",
+      "price": 258.4800109863281
+    },
+    {
+      "symbol": "JPM",
+      "name": "JPMORGAN CHASE & CO",
+      "sector": "Banks",
+      "as_of": "2026-12-11",
+      "price": 302.8999938964844
+    },
+    {
+      "symbol": "KO",
+      "name": "COCA COLA CO",
+      "sector": "Beverages",
+      "as_of": "2026-12-11",
+      "price": 94.18000030517578
+    },
+    {
+      "symbol": "LLY",
+      "name": "ELI LILLY & Co",
+      "sector": "Pharmaceuticals",
+      "as_of": "2026-12-11",
+      "price": 1374.8599853515625
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "sector": "Interactive media",
+      "as_of": "2026-12-11",
+      "price": 687.3400268554688
+    },
+    {
+      "symbol": "MSFT",
+      "name": "MICROSOFT CORP",
+      "sector": "Software",
+      "as_of": "2026-12-11",
+      "price": 439.9100036621094
+    },
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA CORP",
+      "sector": "Semiconductors",
+      "as_of": "2026-12-11",
+      "price": 127.52999877929688
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "sector": "Automobiles",
+      "as_of": "2026-10-15",
+      "price": 362.44000244140625
+    },
+    {
+      "symbol": "UNH",
+      "name": "UNITEDHEALTH GROUP INC",
+      "sector": "Managed care",
+      "as_of": "2026-12-11",
+      "price": 341.69000244140625
+    },
+    {
+      "symbol": "V",
+      "name": "VISA INC.",
+      "sector": "Payments",
+      "as_of": "2026-12-11",
+      "price": 429.3999938964844
+    },
+    {
+      "symbol": "WMT",
+      "name": "Walmart Inc.",
+      "sector": "Consumer staples retail",
+      "as_of": "2026-12-11",
+      "price": 124.16999816894531
+    },
+    {
+      "symbol": "XOM",
+      "name": "EXXON MOBIL CORP",
+      "sector": "Integrated oil",
+      "as_of": "2026-12-11",
+      "price": 152.5399932861328
+    }
+  ]
+}
